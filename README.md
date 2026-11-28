@@ -63,3 +63,6 @@ Until REGIONAL_CENTER can't get approved by SUPERADMIN, It can approve profiles.
 Content-Security-Policy -- <script nonce="RandomValue" type="text/javascript"></script> and SRI (Subresource Integrity) --- 
 
 Biome --[Linter] -- A Good Tool for Linting and Formatting Code
+Drik Siddha Panchang from Sanskrit vidyalaya, varanasi. Good for astronomical predection
+
+
