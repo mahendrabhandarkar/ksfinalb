@@ -1,0 +1,40 @@
+nvm install 22
+node -v
+ng new angular-tutorial
+ng serve --open
+-- Signal and property for function use
+-- Interpolation with Signals --- name = signal("test content"); {{name()}}
+npm install -g @angular/cli
+ng version
+ng generate component home
+ng generate service auth
+ng generate directory autofocus
+ng generate pipe dataformate
+ng generate component events
+ng build
+ng help
+ng mcp -- for fast development and best practices via MCP
+component type: Standalone Component and Modular Component (obsolete)
+Component created using which three parts.
+Event Binding with Signals -- $event, input Events -- (eventName) = "methodName()"; --- <button (click)="increment()">Click Me</button> <p> Count: {{count}} </p>
+<input (input)="updateUser($event.target.value)"></input>
+Click Event, Input Event, Keyup Event, Mouse Events, Focus Events, Blur Events, etc.
+DataType: string, number, boolean, unknown, any
+@if, @else, @else if, @for(item of items; track $index; let i = $index) { },ngfor vs @for,
+For Loop Contextual Variables -- $index, $count, $first, $last, $event / $odd
+Effect vs Computed Signal.  Effect is used to rerun same code with different value.
+Effect Autorun, UpdateSignal with Effect Runs, Toggle with Effect, backtick vs this, Effect autorun when signal changes, effect with setTimeOut, etc
+Effect is synchronous, in future it will become asynchronous
+Pipes in Angular, DatePipe, CurrencyPipe, PercentPipe, jsonPipe
+Signal Deep Dive -- Fine-grained reactivity, Signal graph, Avoid over-rendering
+Stores with Signals, NgRx vs Signal Store, Create CounterStore (Global Store)
+Forms with Signals
+Reusable Components (Card), Used input() for dynamic data, Used <ng-content> for flexible content.
+Routing, NestedRoutes , Child Routing, Routing Flow
+Route Guards -- CanDeactivate, AuthGuard CanDeactivate
+
+Query parameters,
+Navigation API
+Angular LifeCycle Hooks - constructor, ngOnInit, ngOnChanges, afterNexRender, afterEveryRender, ngOnDestroy
+jsonserver for api creation -- npm install json-server, Call GET API with toSignal Method.
+ThunderClient -- VSCode Extension -- Lightweight Rest APi Client for VSCode
